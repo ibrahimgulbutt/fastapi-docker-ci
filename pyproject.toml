@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+# The tests import the application package from the repository root.
+# Setting this explicitly is what makes `pytest` work the same on a laptop,
+# in a container and on a CI runner, instead of only in the directory you
+# happened to be standing in.
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
